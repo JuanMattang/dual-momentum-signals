@@ -326,16 +326,16 @@
     }
   },
   "today": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "type": "오늘",
     "canary": {
       "AGG": {
-        "score": -0.1469,
-        "z_score": -1.7037
+        "score": -0.1883,
+        "z_score": -1.9453
       },
       "EEM": {
-        "score": -1.4168,
-        "z_score": -2.4812
+        "score": -1.2658,
+        "z_score": -2.3369
       }
     },
     "bil_ratio": 0.9012,
@@ -343,37 +343,37 @@
       {
         "ticker": "BIL",
         "name": "초단기채(현금)",
-        "weight": 0.9111
-      },
-      {
-        "ticker": "VNQ",
-        "name": "미국 리츠",
-        "weight": 0.0198,
-        "score": 0.0568
-      },
-      {
-        "ticker": "EWJ",
-        "name": "일본 주식",
-        "weight": 0.0198,
-        "score": 0.0339
+        "weight": 0.9012
       },
       {
         "ticker": "SPLG",
         "name": "미국 대형주",
-        "weight": 0.0165,
+        "weight": 0.0198,
         "score": 0.1227
       },
       {
         "ticker": "QQQM",
         "name": "미국 나스닥100",
-        "weight": 0.0165,
-        "score": 0.0898
+        "weight": 0.0198,
+        "score": 0.0905
       },
       {
-        "ticker": "IWM",
-        "name": "미국 소형주",
-        "weight": 0.0165,
-        "score": 0.0276
+        "ticker": "VNQ",
+        "name": "미국 리츠",
+        "weight": 0.0198,
+        "score": 0.0511
+      },
+      {
+        "ticker": "EWJ",
+        "name": "일본 주식",
+        "weight": 0.0198,
+        "score": 0.0434
+      },
+      {
+        "ticker": "EWY",
+        "name": "한국 주식",
+        "weight": 0.0198,
+        "score": 0.0408
       }
     ],
     "all_scores": [
@@ -385,102 +385,102 @@
       {
         "ticker": "QQQM",
         "name": "미국 나스닥100",
-        "score": 0.0898
+        "score": 0.0905
       },
       {
         "ticker": "VNQ",
         "name": "미국 리츠",
-        "score": 0.0568
+        "score": 0.0511
       },
       {
         "ticker": "EWJ",
         "name": "일본 주식",
-        "score": 0.0339
-      },
-      {
-        "ticker": "IWM",
-        "name": "미국 소형주",
-        "score": 0.0276
+        "score": 0.0434
       },
       {
         "ticker": "EWY",
         "name": "한국 주식",
-        "score": 0.0243
+        "score": 0.0408
+      },
+      {
+        "ticker": "IWM",
+        "name": "미국 소형주",
+        "score": 0.0306
       },
       {
         "ticker": "INDA",
         "name": "인도 주식",
-        "score": 0.0228
-      },
-      {
-        "ticker": "BNDX",
-        "name": "글로벌 채권",
-        "score": -0.0258
+        "score": 0.0174
       },
       {
         "ticker": "EFA",
         "name": "선진국 주식",
-        "score": -0.0306
+        "score": -0.0209
       },
       {
         "ticker": "EEM",
         "name": "신흥국 주식",
-        "score": -0.0347
+        "score": -0.0264
+      },
+      {
+        "ticker": "BNDX",
+        "name": "글로벌 채권",
+        "score": -0.0277
       },
       {
         "ticker": "AGG",
         "name": "미국 종합채권",
-        "score": -0.0397
+        "score": -0.0419
       },
       {
         "ticker": "MBB",
         "name": "미국 모기지채",
-        "score": -0.0425
+        "score": -0.046
       },
       {
         "ticker": "HYG",
         "name": "하이일드 채권",
-        "score": -0.0534
+        "score": -0.0519
       },
       {
         "ticker": "TIP",
         "name": "물가연동채",
-        "score": -0.0566
+        "score": -0.0579
       },
       {
         "ticker": "LQD",
         "name": "투자등급 회사채",
-        "score": -0.06
+        "score": -0.0621
       },
       {
         "ticker": "EMB",
         "name": "신흥국 국채",
-        "score": -0.0632
-      },
-      {
-        "ticker": "TLT",
-        "name": "미국 장기국채",
-        "score": -0.0713
+        "score": -0.0635
       },
       {
         "ticker": "EWG",
         "name": "독일 주식",
-        "score": -0.087
+        "score": -0.0731
       },
       {
-        "ticker": "PDBC",
-        "name": "원자재",
-        "score": -0.1006
+        "ticker": "TLT",
+        "name": "미국 장기국채",
+        "score": -0.0755
       },
       {
         "ticker": "EWZ",
         "name": "브라질 주식",
-        "score": -0.1987
+        "score": -0.1866
+      },
+      {
+        "ticker": "PDBC",
+        "name": "원자재",
+        "score": -0.2534
       },
       {
         "ticker": "GLDM",
         "name": "금",
-        "score": -0.2488
+        "score": -0.255
       }
     ]
   },
